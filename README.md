@@ -19,4 +19,4 @@
 รับผิดชอบการวิเคราะห์ความต้องการเบื้องต้น ออกแบบ UX/UI และวางโครงสร้างหน้าจอหลัก ได้แก่ ระบบยืนยันตัวตน (Authentication), การตั้งค่าโปรไฟล์ผู้ใช้ (User Profile Setup), หน้าแดชบอร์ดหลัก (Home Dashboard) และปฏิทินการออกกำลังกาย (Workout Calendar)
 
 ## Demo
-- ยังไม่มีลิงก์เดโมออนไลน์หรือวิดีโอสาธิต (สามารถแนบวิดีโอสั้นความยาว 1 นาทีเพิ่มเติมในภายหลัง)
+(https://drive.google.com/file/d/1ObNZqgmixTJ7uRV2CAlas51XyuLwUrbp/view?usp=drive_link)
